@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>You're In | New-U Hair Replacement Specialists</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #6c6c6c;
+    --line: #ececec;
+    --mint-bg: #e9f5f0;
+    --mint-border: #cfe9df;
+    --teal: #1f7a5c;
+    --green: #2e9e6b;
+    --gold-a: #e3ad55;
+    --gold-b: #c5862c;
+    --card: #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body { height: 100%; }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: var(--ink);
+    background:
+      radial-gradient(1200px 600px at 50% -10%, #ffffff 0%, #f6f4ef 55%, #f0ede5 100%);
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+    align-items: safe center;
+    justify-content: center;
+    padding: 32px 18px;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 520px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 26px;
+    padding: 48px 40px 40px;
+    box-shadow:
+      0 1px 2px rgba(20, 20, 20, 0.04),
+      0 24px 60px -22px rgba(30, 30, 30, 0.22);
+    text-align: center;
+  }
+
+  .logo {
+    width: 248px;
+    max-width: 78%;
+    margin: 0 auto 14px;
+    display: block;
+  }
+
+  .divider {
+    width: 46px;
+    height: 3px;
+    border-radius: 3px;
+    background: linear-gradient(90deg, var(--gold-a), var(--gold-b));
+    margin: 0 auto 28px;
+  }
+
+  h1 {
+    font-size: clamp(30px, 7vw, 40px);
+    line-height: 1.1;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 14px;
+  }
+
+  .subhead {
+    font-size: 17px;
+    line-height: 1.55;
+    color: var(--muted);
+    max-width: 400px;
+    margin: 0 auto 30px;
+  }
+  .subhead b { color: var(--ink); font-weight: 600; }
+
+  .callout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    background: var(--mint-bg);
+    border: 1px solid var(--mint-border);
+    border-radius: 16px;
+    padding: 22px 20px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .callout:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px -14px rgba(31, 122, 92, 0.5);
+  }
+  .callout .icon {
+    flex: 0 0 46px;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 1px solid var(--mint-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--teal);
+  }
+  .callout .label {
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--teal);
+  }
+  .callout .number {
+    display: block;
+    width: 100%;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+  }
+
+  .hint {
+    font-size: 13.5px;
+    color: var(--muted);
+    margin: 12px 0 26px;
+  }
+
+  .confirm {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    font-size: 15.5px;
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 26px;
+  }
+  .confirm svg { flex: 0 0 auto; color: var(--green); }
+
+  .offer {
+    background: linear-gradient(100deg, var(--gold-a), var(--gold-b));
+    color: #fff;
+    border-radius: 14px;
+    padding: 15px 20px;
+    font-size: 15px;
+    line-height: 1.45;
+    font-weight: 600;
+    box-shadow: 0 14px 28px -16px rgba(197, 134, 44, 0.8);
+  }
+  .offer .amt { font-weight: 800; }
+
+  .foot {
+    margin-top: 26px;
+    font-size: 12.5px;
+    color: #a3a3a3;
+    letter-spacing: 0.02em;
+  }
+
+  /* fade-up */
+  .fade { opacity: 0; transform: translateY(14px); animation: up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) forwards; }
+  .d1 { animation-delay: 0.05s; }
+  .d2 { animation-delay: 0.15s; }
+  .d3 { animation-delay: 0.25s; }
+  .d4 { animation-delay: 0.35s; }
+  .d5 { animation-delay: 0.45s; }
+  .d6 { animation-delay: 0.55s; }
+  @keyframes up { to { opacity: 1; transform: translateY(0); } }
+  @media (prefers-reduced-motion: reduce) {
+    .fade { animation: none; opacity: 1; transform: none; }
+  }
+
+  @media (max-width: 600px) {
+    body { padding: 26px 14px; }
+    .card { padding: 38px 24px 32px; border-radius: 22px; }
+    h1 { font-size: clamp(28px, 8vw, 38px); }
+    .subhead { font-size: 16px; }
+    .callout .number { font-size: 24px; }
+  }
+  @media (max-width: 380px) {
+    body { padding: 18px 10px; }
+    .card { padding: 32px 18px 28px; border-radius: 20px; }
+    .callout .number { font-size: 22px; }
+    .offer { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo fade d1" src="../logo.png" alt="New-U Hair Replacement Specialists" />
+
+    <div class="divider fade d1"></div>
+
+    <h1 class="fade d2">You're In!<br />Now Watch Your Phone</h1>
+
+    <p class="subhead fade d3">
+      <b>Ron</b> will call you to schedule your free consultation.
+    </p>
+
+    <a class="callout fade d4" href="tel:+15854552069">
+      <span class="icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+      </span>
+      <span class="label">Watch for a call from</span>
+      <span class="number">(585) 455-2069</span>
+    </a>
+
+    <p class="hint fade d4">Save the number so it doesn't go to voicemail.</p>
+
+    <div class="confirm fade d5">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 6 9 17l-5-5" />
+      </svg>
+      <span>Text him back to confirm and we'll hold your spot.</span>
+    </div>
+
+    <div class="offer fade d6">
+      Only <b>3 spots left</b>. Confirm today and take
+      <span class="amt">$100 off</span> your hair system or topper, plus a free consultation.
+    </div>
+
+    <p class="foot fade d6">New-U Hair Replacement Specialists · Rochester, NY</p>
+  </main>
+</body>
+</html>

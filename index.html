@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>Free Consultation + $100 Off | New-U Hair Replacement Specialists</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Serif:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #6c6c6c;
+    --line: #ececec;
+    --mint-bg: #e9f5f0;
+    --mint-border: #cfe9df;
+    --teal: #1f7a5c;
+    --green: #2e9e6b;
+    --gold-a: #e3ad55;
+    --gold-b: #c5862c;
+    --card: #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { height: 100%; }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: var(--ink);
+    background:
+      radial-gradient(1200px 600px at 50% -10%, #ffffff 0%, #f6f4ef 55%, #f0ede5 100%);
+    min-height: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 40px 18px;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 540px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 26px;
+    padding: 46px 40px 38px;
+    box-shadow:
+      0 1px 2px rgba(20, 20, 20, 0.04),
+      0 24px 60px -22px rgba(30, 30, 30, 0.22);
+    text-align: center;
+  }
+
+  .logo {
+    width: 240px;
+    max-width: 76%;
+    margin: 0 auto 14px;
+    display: block;
+  }
+
+  .divider {
+    width: 46px;
+    height: 3px;
+    border-radius: 3px;
+    background: linear-gradient(90deg, var(--gold-a), var(--gold-b));
+    margin: 0 auto 24px;
+  }
+
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 14px;
+  }
+
+  h1 {
+    font-size: clamp(30px, 7vw, 42px);
+    line-height: 1.08;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+  h1 .amt {
+    background: linear-gradient(100deg, var(--gold-a), var(--gold-b));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .subhead {
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--muted);
+    max-width: 400px;
+    margin: 0 auto 22px;
+  }
+  .subhead b { color: var(--ink); font-weight: 600; }
+
+  .offer {
+    display: inline-block;
+    background: linear-gradient(100deg, var(--gold-a), var(--gold-b));
+    color: #fff;
+    border-radius: 999px;
+    padding: 10px 22px;
+    font-size: 14.5px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    box-shadow: 0 14px 28px -16px rgba(197, 134, 44, 0.8);
+    margin-bottom: 22px;
+  }
+
+  .instruct {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 20px;
+  }
+
+  .formwrap {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 6px;
+    overflow: hidden;
+  }
+  .formwrap iframe {
+    width: 100%;
+    min-height: 600px;
+    border: none;
+    border-radius: 12px;
+    display: block;
+  }
+
+  .foot {
+    margin-top: 24px;
+    font-size: 12.5px;
+    color: #a3a3a3;
+    letter-spacing: 0.02em;
+  }
+
+  /* fade-up */
+  .fade { opacity: 0; transform: translateY(14px); animation: up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) forwards; }
+  .d1 { animation-delay: 0.05s; }
+  .d2 { animation-delay: 0.15s; }
+  .d3 { animation-delay: 0.25s; }
+  .d4 { animation-delay: 0.35s; }
+  .d5 { animation-delay: 0.45s; }
+  @keyframes up { to { opacity: 1; transform: translateY(0); } }
+  @media (prefers-reduced-motion: reduce) {
+    .fade { animation: none; opacity: 1; transform: none; }
+  }
+
+  @media (max-width: 600px) {
+    body { padding: 26px 14px; }
+    .card { padding: 36px 22px 30px; border-radius: 22px; }
+    .subhead { font-size: 16px; }
+    .formwrap iframe { min-height: 560px; }
+  }
+  @media (max-width: 380px) {
+    body { padding: 18px 10px; }
+    .card { padding: 30px 16px 26px; border-radius: 20px; }
+    .eyebrow { letter-spacing: 0.12em; font-size: 11px; }
+    .offer { font-size: 13.5px; padding: 9px 18px; }
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo fade d1" src="logo.png" alt="New-U Hair Replacement Specialists" />
+
+    <div class="divider fade d1"></div>
+
+    <p class="eyebrow fade d2">Exclusive Referral Offer</p>
+
+    <h1 class="fade d2">Free Consultation +<br /><span class="amt">$100 Off</span></h1>
+
+    <p class="subhead fade d3">
+      Someone you know sent you. That gets you a <b>free consultation</b> and <b>$100 off</b> any hair system or topper at New-U.
+    </p>
+
+    <div class="offer fade d3">Only 3 spots left</div>
+
+    <p class="instruct fade d4">Submit your info below to lock yours in.</p>
+
+    <div class="formwrap fade d5">
+      <iframe
+    src="https://api.leadconnectorhq.com/widget/form/dWeGW2BtSaccdou6exp6"
+    style="width:100%;min-height:674px;border:none;border-radius:12px"
+    id="inline-dWeGW2BtSaccdou6exp6"
+    data-layout="{'id':'INLINE'}"
+    data-trigger-type="alwaysShow"
+    data-trigger-value=""
+    data-activation-type="alwaysActivated"
+    data-activation-value=""
+    data-deactivation-type="neverDeactivate"
+    data-deactivation-value=""
+    data-form-name="Referral form"
+    data-height="674"
+    data-layout-iframe-id="inline-dWeGW2BtSaccdou6exp6"
+    data-form-id="dWeGW2BtSaccdou6exp6"
+    title="Referral form"
+        >
+</iframe>
+    </div>
+
+    <p class="foot fade d5">New-U Hair Replacement Specialists · Rochester, NY</p>
+  </main>
+  <script src="https://link.msgsndr.com/js/form_embed.js"></script>
+</body>
+</html>
